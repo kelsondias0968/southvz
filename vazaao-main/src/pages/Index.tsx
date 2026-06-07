@@ -36,7 +36,7 @@ const Index = () => {
             transition={{ delay: 0.3 }}
             className="text-2xl font-bold text-foreground"
           >
-            Vazados Angola 🔥
+            Mzansi Leaks 🔥
           </motion.h1>
           <motion.p
             initial={{ y: 10, opacity: 0 }}
@@ -44,7 +44,7 @@ const Index = () => {
             transition={{ delay: 0.4 }}
             className="text-muted-foreground text-sm mt-1"
           >
-            @vazados_angola_bot
+            @mzansi_leaks_bot
           </motion.p>
         </div>
 

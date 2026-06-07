@@ -112,9 +112,9 @@ const ChatPage = () => {
         </button>
         <img src={botAvatar} alt="" className="w-10 h-10 rounded-full object-cover" />
         <div className="flex-1 min-w-0">
-          <h2 className="text-foreground font-medium text-sm truncate">Vazados Angola 🔥</h2>
+          <h2 className="text-foreground font-medium text-sm truncate">Mzansi Leaks 🔥</h2>
           <p className="text-primary text-xs">
-            {isTyping ? "digitando..." : "online"}
+            {isTyping ? "typing..." : "online"}
           </p>
         </div>
         <button className="text-muted-foreground">
@@ -168,7 +168,7 @@ const ChatPage = () => {
         ) : (
           <div className="flex items-center gap-2">
             <div className="flex-1 bg-secondary rounded-full px-4 py-2 text-sm text-muted-foreground">
-              Mensagem
+              Message
             </div>
           </div>
         )}

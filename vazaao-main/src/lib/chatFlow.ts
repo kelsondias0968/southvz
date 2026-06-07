@@ -17,21 +17,21 @@ export type ChatStep = {
 export const chatFlow: ChatStep[] = [
   {
     type: "bot-text",
-    text: "Você está em um lugar confortável para ver as anônimas mais gostosas de Angola? 🔥",
+    text: "Are you somewhere private to see the hottest anonymous slay queens in Mzansi? 🔥",
     typingDelay: 3000,
   },
   {
     type: "user-options",
-    options: ["Sim ✅"],
+    options: ["Yes ✅"],
   },
   {
     type: "bot-text",
-    text: "Ok, vou te mandar um pouco do que você vai ver nesse grupo secreto.",
+    text: "Lekker bru, let me send you a taste of what's inside this secret group.",
     typingDelay: 3000,
   },
   {
     type: "bot-text",
-    text: "Aqui elas se soltam, podem ser as mais safadas e ainda têm uma vida normal 🔥🔥 Sem que ninguém saiba.\n\nA tua prima pode ser uma das safadas desse grupo e ninguém da sua família saber.\n\nAqui em baixo vou te mandar algumas fotos das gostosas anônimas. 👇",
+    text: "These slay queens go all out — the most fire content and they still live their normal lives 🔥🔥 No one even knows.\n\nYour neighbour or even your cousin could be one of these okes and her family would never suspect a thing.\n\nCheck below, I'm dropping some pics of our anonymous hotties 👇",
     typingDelay: 5000,
   },
   {
@@ -41,30 +41,30 @@ export const chatFlow: ChatStep[] = [
   },
   {
     type: "bot-text",
-    text: "Gostou? 😏",
+    text: "Lekker hey? 😏",
     typingDelay: 3000,
   },
   {
     type: "user-options",
-    options: ["Sim 🔥"],
+    options: ["Sharp 🔥"],
   },
   {
     type: "bot-text",
-    text: "Isso ainda é pouco, você verá vídeos amadores de mulheres apaixonadas por sexo 🔥\n\nElas gravam-se a foder com seus amantes e mandam para nós sem medo. Nesse grupo elas podem ser quem são sem nenhum filtro.",
+    text: "That's just a preview bru, you'll see amateur videos of women who are absolutely mad about it 🔥\n\nThey record themselves and send it to us without fear. In this group they can be who they really are — no filter, no shame.",
     typingDelay: 5000,
   },
   {
     type: "bot-text",
-    text: "Você realmente quer fazer parte? 🤔",
+    text: "You really want to be part of this? 🤔",
     typingDelay: 3000,
   },
   {
     type: "user-options",
-    options: ["Claro, vamos continuar 💯"],
+    options: ["Sharp, let's go 💯"],
   },
   {
     type: "bot-text",
-    text: "Claro que se você quiser pode marcar encontros com essas gostosas sedentas por sexo e não é sexo pago 💰\n\nSão duas pessoas que desejam algo em comum.",
+    text: "And if you want, you can arrange to meet these skhokho slay queens who are hungry for action — and it's not a paid thing 💰\n\nJust two people who want the same thing, sharp sharp.",
     typingDelay: 5000,
   },
   {
@@ -74,30 +74,30 @@ export const chatFlow: ChatStep[] = [
   },
   {
     type: "bot-text",
-    text: "Eles se conheceram no grupo anónimo e tiveram uma tarde de sexo no Kilamba. 🏠🔥",
+    text: "These two met in the anonymous group and had a fire afternoon in Sandton 🏠🔥",
     typingDelay: 5000,
   },
   {
     type: "bot-text",
-    text: "Mas você precisa ser sigiloso 🤫\nNão comente sobre o que nós fazemos aqui.",
+    text: "But you gotta keep this lowkey bru 🤫\nDon't tell anyone what we do here, eish.",
     typingDelay: 3000,
   },
   {
     type: "user-options",
-    options: ["Claro, vou ter cuidado 🤐"],
+    options: ["Sharp, I'll keep it quiet 🤐"],
   },
   {
     type: "bot-text",
-    text: "Qual é o seu tipo de mulher? 👀",
+    text: "What's your type of woman? 👀",
     typingDelay: 3000,
   },
   {
     type: "user-options",
-    options: ["Magra e gostosa 🍑", "Grossa e gostosa 🍑", "Tanto faz 😈"],
+    options: ["Slim and fire 🍑", "Thick and juicy 🍑", "Any will do 😈"],
   },
   {
     type: "bot-text",
-    text: "Ok, aqui temos tudo que você deseja 🔥\n\nNão importa em qual parte de Angola você esteja, tem sempre uma tesuda para ti. 😈",
+    text: "Lekker, we've got everything you're looking for 🔥\n\nNo matter where in Mzansi you are, there's always a skhokho ready for you. 😈",
     typingDelay: 5000,
   },
   {
@@ -117,12 +117,12 @@ export const chatFlow: ChatStep[] = [
   },
   {
     type: "bot-text",
-    text: "Esse grupo é 100% privado 🔒\nPara entrar você precisa passar por um filtro.",
+    text: "This group is 100% private 🔒\nTo get in you need to pass through a filter.",
     typingDelay: 5000,
   },
   {
     type: "bot-text",
-    text: "Você poderá acessar por 3 planos: 👇",
+    text: "You can access through 3 plans: 👇",
     typingDelay: 3000,
   },
   {

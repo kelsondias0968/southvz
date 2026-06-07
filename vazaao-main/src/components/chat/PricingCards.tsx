@@ -16,26 +16,26 @@ const PricingCards = () => {
 
   const plans = [
     {
-      name: "Plano 15 Dias ⏱️",
-      benefits: "✅ 100 vídeos exclusivos\n✅ 245 fotos de mulheres gostosas 🍑",
-      price: "3.500 Kz",
-      link: "https://empire-checkout.lovable.app/checkout/assinatura-15-dias",
+      name: "15 Day Plan ⏱️",
+      benefits: "✅ 100 exclusive videos\n✅ 245 pics of fire slay queens 🍑",
+      price: "R 99",
+      link: "https://app.quorapay.online/pay/82916af7-b6e0-4fc9-8ee0-0d41a95e19f5",
       highlight: false,
     },
     {
-      name: "Plano 1 Mês 🔥",
-      benefits: "✅ 1.000 vídeos e 2.500 fotos\n✅ Conteúdos actualizados diariamente 🔄\n✅ 1 conteúdo personalizado de uma gostosa de sua preferência ✨",
-      price: "5.000 Kz",
-      link: "https://empire-checkout.lovable.app/checkout/assinatura-1-mes",
+      name: "1 Month Plan 🔥",
+      benefits: "✅ 1,000 videos and 2,500 pics\n✅ Fresh content dropped daily 🔄\n✅ 1 personalised content from a slay queen of your choice ✨",
+      price: "R 149",
+      link: "https://app.quorapay.online/pay/a9b2b7cb-fd40-4d1d-b56b-53564e0f42e1",
       highlight: false,
     },
     {
-      name: "Conteúdo Vitalício 💎",
-      benefits: "✅ 20.000 fotos e vídeos\n✅ Conteúdos actualizados todos os dias 📅\n✅ Vazados nacionais em primeira mão 🇦🇴\n✅ Opção chat de encontros com garotas gostosas 💬\n✅ Vazados de brasileiras 🇧🇷\n✅ 2 vídeo chamadas hots com gostosas de sua preferência 🔥",
-      price: "9.900 Kz",
-      link: "https://empire-checkout.lovable.app/checkout/assinatura-vitalicia",
+      name: "Lifetime Access 💎",
+      benefits: "✅ 20,000 pics and videos\n✅ Content updated every day 📅\n✅ Mzansi leaks first hand 🇿🇦\n✅ Meet-up chat with fire slay queens 💬\n✅ International leaks 🌍\n✅ 2 hot video calls with slay queens of your choice 🔥",
+      price: "R 299",
+      link: "https://app.quorapay.online/pay/eb270b48-937f-4b42-b406-62e1cfabc6c0",
       highlight: true,
-      badge: "MAIS ESCOLHIDO 🔥"
+      badge: "MOST POPULAR 🔥"
     },
   ];
 
@@ -89,7 +89,7 @@ const PricingCards = () => {
         className="bg-destructive/10 border border-destructive/30 rounded-2xl p-4 text-center backdrop-blur-sm"
       >
         <p className="text-destructive text-xs font-bold mb-3 uppercase tracking-wider">
-          ⚠️ Só temos 7 vagas neste momento!
+          ⚠️ Only 7 spots available right now!
         </p>
         <div className="flex justify-center items-center gap-2">
           <div className="bg-destructive text-white font-mono font-black text-2xl px-3 py-1 rounded-xl shadow-lg">
@@ -101,12 +101,12 @@ const PricingCards = () => {
           </div>
         </div>
         <p className="text-destructive/70 text-[10px] mt-3 font-medium">
-          A sua oportunidade expira quando o relógio zerar! ⏰
+          Your chance expires when the timer hits zero! ⏰
         </p>
       </motion.div>
 
       <p className="text-muted-foreground/60 text-[11px] text-center italic">
-        Acesso imediato após confirmação do pagamento ✅
+        Immediate access after payment confirmation ✅
       </p>
     </div>
   );
