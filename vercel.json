@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd vazaao-main && npm install && npm run build",
+  "outputDirectory": "vazaao-main/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
